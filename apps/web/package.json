@@ -10,7 +10,7 @@
     "serve:export": "node serve-export.mjs"
   },
   "dependencies": {
-    "next": "^16.2.10",
+    "next": "^16.4.6",
     "react": "19.0.0",
     "react-dom": "19.0.0"
   },
